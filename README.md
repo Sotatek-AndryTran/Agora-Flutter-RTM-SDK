@@ -25,6 +25,19 @@ Agora.io provides building blocks for you to add real-time messaging through a s
 
 To use this plugin, add `agora_rtm` as a [dependency in your pubspec.yaml file](https://flutter.io/platform-plugins/).
 
+## iOS dependency managers
+
+The plugin supports CocoaPods and Swift Package Manager. Both use Agora RTM 2.3.1 and Iris RTM 2.3.1, the same versions as Android. Swift Package Manager requires iOS 13.0 or later.
+
+With CocoaPods, add the Agora spec source to the top of your `ios/Podfile`. The 2.3.1 pods are not on the CocoaPods CDN:
+
+```ruby
+source 'https://download.agora.io/cocoapods/'
+source 'https://cdn.cocoapods.org/'
+```
+
+With Swift Package Manager, AOSL comes from the `AgoraInfra_iOS` package, which `AgoraRtcEngine_iOS` also uses. It resolves to the newest 1.x release from 1.3.5. To stay on 1.3.5, add `https://github.com/AgoraIO/AgoraInfra_iOS.git` to your Xcode project with the exact version 1.3.5.
+
 ## Getting Started
 
 * See the [example](example) directory for a sample app using AgoraRtm.

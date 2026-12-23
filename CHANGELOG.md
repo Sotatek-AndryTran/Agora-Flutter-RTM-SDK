@@ -4,6 +4,7 @@
 
 * Update Android/iOS Native RTM and Iris dependencies to the official Agora 2.3.1 release.
 * Require iOS 11.0 or later to match the official Native RTM SDK.
+* Support Swift Package Manager on iOS (iOS 13.0 or later), with the same RTM and Iris versions as CocoaPods.
 * Add the semantic `getUserOnlineStatus` API and adapt the 2.3.1 event/configuration headers.
 * Preserve the `RtmStatus` error contract for stream text and binary publishing.
 * Validate real Dart callback-to-Future routing and restore the supported CI toolchain matrix.
